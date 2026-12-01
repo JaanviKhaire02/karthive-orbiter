@@ -1,3 +1,11 @@
+Contributor
+Jaanvi Khaire
+
+My Contribution
+Frontend collaboration
+UI improvements
+Testing and project support
+
 # Welcome to your Lovable project
 
 ## Project info
