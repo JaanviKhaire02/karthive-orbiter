@@ -1,35 +1,5 @@
-Karthive Orbiter
-A collaborative web application built using React, TypeScript, Vite, and Tailwind CSS.
+![Uploading image.png…]()
 
-My Contribution
-
-
-Frontend collaboration
-
-UI improvements
-
-Testing and project support
-
-Feature enhancement and project maintenance
-
-Technologies Used
-
-React
-
-TypeScript
-
-Vite
-
-Tailwind CSS
-
-shadcn/ui
-
-Repository
-
-This repository is a fork of the original project and is maintained as part of my collaborative development work.
-
-Contributor
-Janvi Khaire
 
 # Welcome to your Lovable project
 
